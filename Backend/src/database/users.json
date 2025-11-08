@@ -2,11 +2,19 @@
   "users": [
     {
       "id": 1,
-      "nombre": "Gloria Mosquera",
-      "email": "gloria@equipo.com",
-      "password": "$2a$10$R5mszPiLGG8iMegbBQDBNOHLRZwGwqSOylXYJqwcJRF1oHuwyPcSC",
+      "nombre": "Usuario Prueba",
+      "email": "prueba@correo.co",
+      "password": "$2b$10$K8wI.5qy3V6p2V9Q8aZ8u.O8aZ8u.O8aZ8u.O8aZ8u.O8aZ8u",
       "rol": "user",
-      "createdAt": "2025-11-08T03:59:21.214Z"
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "nombre": "pruebaII",
+      "email": "prueba2@correo.co",
+      "password": "$2a$10$gWWsXwsrmQjqX6NQqugDyuGjtvZlR9.0pFHsUeimGlXsYoldhBK8O",
+      "rol": "user",
+      "createdAt": "2025-11-08T16:49:10.515Z"
     }
   ]
 }
