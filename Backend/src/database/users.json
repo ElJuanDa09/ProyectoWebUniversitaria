@@ -1,0 +1,12 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "nombre": "Gloria Mosquera",
+      "email": "gloria@equipo.com",
+      "password": "$2a$10$R5mszPiLGG8iMegbBQDBNOHLRZwGwqSOylXYJqwcJRF1oHuwyPcSC",
+      "rol": "user",
+      "createdAt": "2025-11-08T03:59:21.214Z"
+    }
+  ]
+}
